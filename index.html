@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qeydiyyat Formu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Səhifələr arası keçid menyusu (Naviqasiya) -->
+    <nav class="navbar">
+        <a href="index.html" class="active">Qeydiyyat Formu</a>
+        <a href="media.html">Media Səhifəsi</a>
+    </nav>
+
+    <div class="container-card">
+        <h2>Tapşırıq 1: Qeydiyyat Formu</h2>
+        
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="ad" class="main-label">Adınız</label>
+                <input type="text" id="ad" name="ad" placeholder="Adınızı daxil edin" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email" class="main-label">Email</label>
+                <input type="email" id="email" name="email" placeholder="nümunə@mail.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="sifre" class="main-label">Şifrə</label>
+                <input type="password" id="sifre" name="sifre" placeholder="Şifrənizi yazın" required>
+            </div>
+
+            <div class="form-group">
+                <label class="main-label">Cinsiniz</label>
+                <div class="radio-group">
+                    <input type="radio" id="kisi" name="cins" value="kisi">
+                    <label for="kisi" class="inline-label">Kişi</label>
+                    
+                    <input type="radio" id="qadin" name="cins" value="qadin" style="margin-left: 20px;">
+                    <label for="qadin" class="inline-label">Qadın</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="main-label">Hobbiləriniz</label>
+                <div class="checkbox-group">
+                    <p style="margin: 5px 0;"><input type="checkbox" id="idman" name="hobbiler" value="idman"> <label for="idman" class="inline-label">İdman</label></p>
+                    <p style="margin: 5px 0;"><input type="checkbox" id="kitab" name="hobbiler" value="kitab"> <label for="kitab" class="inline-label">Kitab oxumaq</label></p>
+                    <p style="margin: 5px 0;"><input type="checkbox" id="musiqi" name="hobbiler" value="musiqi"> <label for="musiqi" class="inline-label">Musiqi dinləmək</label></p>
+                </div>
+            </div>
+
+            <button type="submit">Qeydiyyatı Tamamla</button>
+        </form>
+    </div>
+
+</body>
+</html>

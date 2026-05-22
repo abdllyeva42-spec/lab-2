@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Səhifəsi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Eyni menyu bura da əlavə olunur ki, geri qayıtmaq mümkün olsun -->
+    <nav class="navbar">
+        <a href="index.html">Qeydiyyat Formu</a>
+        <a href="media.html" class="active">Media Səhifəsi</a>
+    </nav>
+
+    <div class="container-card">
+        <h2>Tapşırıq 2: Media Səhifəsi</h2>
+
+        <!-- Şəkil -->
+        <div class="media-item">
+            <h3>1. Şəkil (&lt;img&gt;)</h3>
+            <img src="manzara.jpg" alt="Gözəl bir mənzərə şəkli">
+        </div>
+
+        <!-- Video -->
+        <div class="media-item">
+            <h3>2. Video (&lt;video&gt;)</h3>
+            <video controls>
+                <source src="video.mp4" type="video/mp4">
+                Brauzeriniz video elementini dəstəkləmir.
+            </video>
+        </div>
+
+        <!-- Audio -->
+        <div class="media-item">
+            <h3>3. Audio (&lt;audio&gt;)</h3>
+            <audio controls>
+                <source src="musiqi.mp3" type="audio/mpeg">
+                Brauzeriniz audio elementini dəstəkləmir.
+            </audio>
+        </div>
+    </div>
+
+</body>
+</html>
